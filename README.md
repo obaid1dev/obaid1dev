@@ -426,3 +426,7 @@ Build → Ship → Learn → Repeat
 <sub>Thanks for stopping by 👋</sub>
 
 </div>
+
+
+
+![Snake animation](https://raw.githubusercontent.com/obaid1dev/obaid1dev/output/github-contribution-grid-snake-dark.svg)
